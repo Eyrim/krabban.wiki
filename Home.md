@@ -1,1 +1,1 @@
-Welcome to the krabban wiki!
+Krabban is a command line kanban tool for tracking your day-to-day activities
